@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+app_backup.py
+app_new_before_*.py
